@@ -1,0 +1,4 @@
+detector,windows,detected,false_alarms,mean_point_f1,mean_auc_pr,window_recall
+conv_autoencoder,18,11,54,0.2290,0.3434,0.6111
+isolation_forest,18,16,89,0.2307,0.2835,0.8889
+rolling_zscore,18,15,171,0.1088,0.1263,0.8333
